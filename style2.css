@@ -1,0 +1,141 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.parent{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    background-color: white;
+    background-position: center;
+    background-size: cover;
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+    background-image: url('./logo2.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+#p1{
+    position: absolute;
+    line-height: 50px;
+    letter-spacing: -5px;
+    font-size: 60px;
+    font-family: "Montserrat", sans-serif;
+    color: #68111a;
+    top: 30px;
+    left: 300px;
+}
+
+img{
+    height:80px;
+    width: 100px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    vertical-align: middle;
+    
+}
+#span1{
+    width: 800px;
+    position: absolute;
+    line-height: 40px;
+    color: #a78488;
+    left :230px;
+}
+#span2{
+    position: absolute;
+    line-height: 70px;
+    left :230px;
+}
+
+#p2{
+    position: absolute;
+    line-height:1.4em;
+    font-family: "Montserrat", sans-serif;
+    color: #68111a;
+    font-size: 15px;
+    top: 30px;
+    right: 30px;
+    
+}
+#span3{
+    position:absolute;
+    top: 7px;
+    right: 1px
+}
+#p3{
+    font-family: "Montserrat", sans-serif;
+    color: #68111a;
+    font-size: 8px;
+    position: absolute;
+    top: 280px ;
+    left : 540px;
+}
+
+.potrait{
+    position: absolute;
+    display: flex;
+    gap:20px;
+    top: 350px;
+    left:540px;
+}
+
+#pt1{
+    height: 180px;
+    width: 180px;
+    border-radius: 15px;
+    
+}
+#p4{
+    position: absolute;
+    font-family:  "Montserrat", sans-serif;
+    color: #68111a;
+    font-size: 20px;
+    text-decoration: underline;
+    top: 500px;
+    left: 30px;
+}
+#p5{
+    position: absolute;
+    line-height: 50px;
+    letter-spacing: -5px;
+    font-size: 60px;
+    font-family: "Montserrat", sans-serif;
+    color: #68111a;
+    top: 600px;
+    left: 400px;
+}
+.span4{
+    position: absolute;
+    width: 500px;
+    left :70px
+
+}
+.grey{
+    color: #a78488;
+}
+#p6{
+    font-family: "Montserrat", sans-serif;
+    white-space: pre;
+    position: absolute;
+    color: #68111a;
+    top: 700px;
+    left: 550px;
+    font-size: 10px;
+}
