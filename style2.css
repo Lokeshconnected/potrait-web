@@ -45,23 +45,18 @@ html, body{
 img{
     height:80px;
     width: 100px;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
     vertical-align: middle;
     
 }
 #span1{
     width: 800px;
-    position: absolute;
     line-height: 40px;
     color: #a78488;
-    left :230px;
+    
 }
 #span2{
-    position: absolute;
     line-height: 70px;
-    left :230px;
+    
 }
 
 #p2{
@@ -96,7 +91,7 @@ img{
     left:540px;
 }
 
-#pt1{
+.pt1{
     height: 180px;
     width: 180px;
     border-radius: 15px;
